@@ -1,8 +1,8 @@
 > **Historical archive.** Collection moved to the [active DGEG Fuel Price Pipeline](https://github.com/Teleyyy/dgeg-fuel-pipeline). Download new daily snapshots from [its releases](https://github.com/Teleyyy/dgeg-fuel-pipeline/releases). The last capture in this archive is 2026-12-03. The original data, code and Git history remain available here. The workflow below describes the former collector.
 
-# dgeg-fuel-download
+# DGEG Fuel Data Archive
 
-[![Daily DGEG Download](https://github.com/Teleyyy/dgeg-fuel-download/actions/workflows/daily.yml/badge.svg)](https://github.com/Teleyyy/dgeg-fuel-download/actions/workflows/daily.yml)
+[![Daily DGEG Download](https://github.com/Teleyyy/dgeg-fuel-data-archive/actions/workflows/daily.yml/badge.svg)](https://github.com/Teleyyy/dgeg-fuel-data-archive/actions/workflows/daily.yml)
 
 Daily scraper and processing pipeline that turns Portuguese fuel-station price listings into a station-by-fuel-by-day panel dataset.
 
