@@ -1,3 +1,5 @@
+> **Historical archive.** Collection moved to the [active DGEG Fuel Price Pipeline](https://github.com/Teleyyy/dgeg-fuel-pipeline). Download new daily snapshots from [its releases](https://github.com/Teleyyy/dgeg-fuel-pipeline/releases). The last capture in this archive is 2026-12-03. The original data, code and Git history remain available here. The workflow below describes the former collector.
+
 # dgeg-fuel-download
 
 [![Daily DGEG Download](https://github.com/Teleyyy/dgeg-fuel-download/actions/workflows/daily.yml/badge.svg)](https://github.com/Teleyyy/dgeg-fuel-download/actions/workflows/daily.yml)
